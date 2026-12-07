@@ -1,2 +1,29 @@
-# SHID-EO-flood-assessment-Arno
-IMPROVING ASSET DAMAGES AND RISKS ASSESSMENT  Leveraging the SHUD Hydrological Model and High-Resolution Earth   Observation Data for Enhanced Flood Damage Assessment at Unipol:   A Case Study of the Arno River Basin 
+# Arno flood assessment
+
+A portfolio showcase of a team course project combining the SHUD hydrological model with Earth observation and spatial inputs. The case study focuses on the March 2025 Florence flood in the Arno River Basin.
+
+[View the website](https://hafizsarwary.github.io/SHUD-EO-flood-assessment-Arno/) | [Read the team report](assets/project-report.pdf)
+
+## Approach
+
+SHUD represents surface and subsurface water movement on an unstructured triangular mesh. The showcase presents the modelling workflow, terrain and river inputs, land cover, soil, meteorological forcing, and the reported flood-depth simulations.
+
+## My contribution
+
+I am Hafizullah Sarwary, a geoinformatics engineer. I prepared the spatial and satellite input data for the SHUD workflow and wrote the documentation. The modelling approach and reported simulations belong to the team project.
+
+## Scope and limitations
+
+Validation was preliminary. The results demonstrate feasibility and should not be read as a performance assessment. Figures 5 and 6 use different date ranges and have unreconciled area totals, so the website presents them separately. AI methods are discussed only as future work.
+
+## Run locally
+
+Clone or download this repository and open `index.html` in a browser. Keep the `assets` folder beside it. There are no build steps or dependencies to install.
+
+The site uses one HTML file, lossless WebP figures and local fonts. Font licences are included in `assets/font-licenses.txt`.
+
+## Credits
+
+Politecnico di Milano, **Space Economy & Earth Observation Business**, AY 2024/25.
+
+Team: Angelica Ceoloni, Qingxuan Tuo, Jiale Guo, Ali Moeinkhah and Hafizullah Sarwary.
