@@ -8,9 +8,9 @@ A portfolio showcase of a team course project combining the SHUD hydrological mo
 
 SHUD represents surface and subsurface water movement on an unstructured triangular mesh. The showcase presents the modelling workflow, terrain and river inputs, land cover, soil, meteorological forcing, and the reported flood-depth simulations.
 
-## My contribution
+## Shared contribution
 
-I am Hafizullah Sarwary, a geoinformatics engineer. I prepared the spatial and satellite input data for the SHUD workflow and wrote the documentation. The modelling approach and reported simulations belong to the team project.
+This was a shared course project. Hafizullah Sarwary worked with the team on spatial and satellite inputs, the SHUD workflow, analysis and documentation. Modelling choices and the interpretation of simulations were discussed together.
 
 ## Scope and limitations
 
